@@ -1,0 +1,241 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);color:var(--color-text-primary);background:transparent}
+.btn-primary{background:#1B4F72;color:#fff;border:none;padding:12px 28px;border-radius:8px;font-size:15px;font-weight:500;cursor:pointer;transition:background 0.2s}
+.btn-primary:hover{background:#154060}
+.btn-outline{background:transparent;color:#1B4F72;border:1.5px solid #1B4F72;padding:11px 24px;border-radius:8px;font-size:15px;font-weight:500;cursor:pointer;transition:all 0.2s}
+.btn-outline:hover{background:#1B4F72;color:#fff}
+.badge{display:inline-block;background:#FEF3E2;color:#854F0B;font-size:12px;font-weight:500;padding:4px 12px;border-radius:20px;border:0.5px solid #FAC775}
+.section-tag{display:inline-block;background:#E6F1FB;color:#185FA5;font-size:12px;font-weight:500;padding:4px 14px;border-radius:20px;margin-bottom:14px}
+</style>
+
+<div style="max-width:680px;overflow:hidden">
+
+<div style="background:#1B4F72;padding:14px 24px;display:flex;align-items:center;justify-content:space-between">
+  <div style="display:flex;align-items:center;gap:8px">
+    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="6" fill="#F39C12"/><rect x="7" y="7" width="9" height="3" rx="1.5" fill="white"/><rect x="7" y="12" width="14" height="2" rx="1" fill="white" opacity="0.8"/><rect x="7" y="16" width="11" height="2" rx="1" fill="white" opacity="0.6"/><circle cx="20" cy="20" r="5" fill="#1B4F72" stroke="#F39C12" stroke-width="1.5"/><path d="M18 20l1.5 1.5L22 18" stroke="white" stroke-width="1.2" stroke-linecap="round"/></svg>
+    <span style="color:#fff;font-size:18px;font-weight:500">DocuWise</span>
+  </div>
+  <nav style="display:flex;gap:24px;align-items:center">
+    <a style="color:rgba(255,255,255,0.8);font-size:13px;text-decoration:none">Fonctionnalités</a>
+    <a style="color:rgba(255,255,255,0.8);font-size:13px;text-decoration:none">Tarifs</a>
+    <a style="color:rgba(255,255,255,0.8);font-size:13px;text-decoration:none">API</a>
+    <button style="background:#F39C12;color:#fff;border:none;padding:8px 18px;border-radius:6px;font-size:13px;font-weight:500;cursor:pointer">Commencer gratuitement</button>
+  </nav>
+</div>
+
+<div style="background:linear-gradient(160deg,#1B4F72 0%,#2E86C1 100%);padding:64px 32px 56px;text-align:center;position:relative;overflow:hidden">
+  <div style="position:absolute;top:-40px;right:-40px;width:200px;height:200px;border-radius:50%;border:40px solid rgba(243,156,18,0.12)"></div>
+  <div style="position:absolute;bottom:-60px;left:-30px;width:160px;height:160px;border-radius:50%;border:30px solid rgba(255,255,255,0.06)"></div>
+  <div class="badge" style="margin-bottom:20px">✦ Conçu pour l'Afrique francophone</div>
+  <h1 style="color:#fff;font-size:38px;font-weight:500;line-height:1.2;margin-bottom:18px">Vos documents<br><span style="color:#F39C12">compris en secondes</span></h1>
+  <p style="color:rgba(255,255,255,0.82);font-size:16px;line-height:1.7;max-width:480px;margin:0 auto 32px">Analysez, résumez et interrogez vos contrats, appels d'offres et documents administratifs grâce à l'IA — sans abonnement, sans engagement.</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:32px">
+    <button class="btn-primary" style="background:#F39C12;font-size:15px;padding:14px 32px">Essayer gratuitement · 100 crédits offerts</button>
+    <button class="btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5)" onmouseover="this.style.background='rgba(255,255,255,0.1)'" onmouseout="this.style.background='transparent'">Voir une démo</button>
+  </div>
+  <div style="display:flex;gap:28px;justify-content:center;flex-wrap:wrap">
+    <div style="display:flex;align-items:center;gap:6px;color:rgba(255,255,255,0.75);font-size:13px">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="7" fill="rgba(255,255,255,0.2)"/><path d="M4 7l2 2 4-4" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>
+      Aucune carte requise
+    </div>
+    <div style="display:flex;align-items:center;gap:6px;color:rgba(255,255,255,0.75);font-size:13px">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="7" fill="rgba(255,255,255,0.2)"/><path d="M4 7l2 2 4-4" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>
+      Crédits sans expiration
+    </div>
+    <div style="display:flex;align-items:center;gap:6px;color:rgba(255,255,255,0.75);font-size:13px">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="7" fill="rgba(255,255,255,0.2)"/><path d="M4 7l2 2 4-4" stroke="white" stroke-width="1.3" stroke-linecap="round"/></svg>
+      Données chiffrées AES-256
+    </div>
+  </div>
+</div>
+
+<div style="background:var(--color-background-secondary);padding:20px 32px;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:12px;border-bottom:0.5px solid var(--color-border-tertiary)">
+  <span style="font-size:12px;color:var(--color-text-secondary);font-weight:500;text-transform:uppercase;letter-spacing:0.5px">Ils nous font confiance</span>
+  <span style="font-size:14px;color:var(--color-text-secondary)">Cabinet Koffi & Associés</span>
+  <span style="color:var(--color-border-tertiary)">·</span>
+  <span style="font-size:14px;color:var(--color-text-secondary)">BOAD Bénin</span>
+  <span style="color:var(--color-border-tertiary)">·</span>
+  <span style="font-size:14px;color:var(--color-text-secondary)">PME Abidjan Hub</span>
+  <span style="color:var(--color-border-tertiary)">·</span>
+  <span style="font-size:14px;color:var(--color-text-secondary)">Université d'Abomey-Calavi</span>
+</div>
+
+<div style="padding:56px 32px">
+  <div style="text-align:center;margin-bottom:40px">
+    <div class="section-tag">Fonctionnalités</div>
+    <h2 style="font-size:26px;font-weight:500;margin-bottom:10px">Tout ce dont vous avez besoin</h2>
+    <p style="color:var(--color-text-secondary);font-size:15px;max-width:420px;margin:0 auto">De l'upload à l'export, DocuWise gère tout le cycle de vie de vos documents sensibles.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px">
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;border-top:3px solid #1B4F72">
+      <div style="width:36px;height:36px;background:#E6F1FB;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="3" y="2" width="12" height="14" rx="2" stroke="#185FA5" stroke-width="1.3"/><line x1="6" y1="6" x2="12" y2="6" stroke="#185FA5" stroke-width="1.2" stroke-linecap="round"/><line x1="6" y1="9" x2="12" y2="9" stroke="#185FA5" stroke-width="1.2" stroke-linecap="round"/><line x1="6" y1="12" x2="9" y2="12" stroke="#185FA5" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Résumé intelligent</h3>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.6">Flash, standard ou détaillé — choisissez votre niveau de profondeur.</p>
+    </div>
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;border-top:3px solid #F39C12">
+      <div style="width:36px;height:36px;background:#FEF3E2;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="6.5" stroke="#854F0B" stroke-width="1.3"/><path d="M9 6v4l2.5 1.5" stroke="#854F0B" stroke-width="1.3" stroke-linecap="round"/></svg>
+      </div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Détection de risques</h3>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.6">Clauses abusives, délais manquants, obligations vagues — détectés automatiquement.</p>
+    </div>
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;border-top:3px solid #1E8449">
+      <div style="width:36px;height:36px;background:#EAF3DE;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 14l2-5 3 2 2-7 3 10" stroke="#3B6D11" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Chat avec le doc</h3>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.6">Posez vos questions en français, obtenez des réponses avec citations précises.</p>
+    </div>
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;border-top:3px solid #8E44AD">
+      <div style="width:36px;height:36px;background:#EEEDFE;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:12px">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="6" height="10" rx="1.5" stroke="#3C3489" stroke-width="1.3"/><rect x="10" y="4" width="6" height="10" rx="1.5" stroke="#3C3489" stroke-width="1.3"/><path d="M8 9h2" stroke="#3C3489" stroke-width="1.3" stroke-linecap="round"/></svg>
+      </div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Comparaison</h3>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.6">Diff visuel entre deux versions d'un contrat, rapport exportable en un clic.</p>
+    </div>
+  </div>
+</div>
+
+<div style="background:var(--color-background-secondary);padding:48px 32px;border-top:0.5px solid var(--color-border-tertiary);border-bottom:0.5px solid var(--color-border-tertiary)">
+  <div style="text-align:center;margin-bottom:36px">
+    <div class="section-tag">Comment ça marche</div>
+    <h2 style="font-size:26px;font-weight:500">Prêt en 30 secondes</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;align-items:start">
+    <div style="text-align:center;padding:16px">
+      <div style="width:44px;height:44px;background:#1B4F72;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;color:#fff;font-size:16px;font-weight:500">1</div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Uploadez</h3>
+      <p style="font-size:12px;color:var(--color-text-secondary);line-height:1.5">PDF, DOCX, images scannées — glissez-déposez votre fichier</p>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:center;padding-top:22px">
+      <svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M0 6h20M16 2l6 4-6 4" stroke="var(--color-border-secondary)" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </div>
+    <div style="text-align:center;padding:16px">
+      <div style="width:44px;height:44px;background:#2E86C1;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;color:#fff;font-size:16px;font-weight:500">2</div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Choisissez</h3>
+      <p style="font-size:12px;color:var(--color-text-secondary);line-height:1.5">Résumé, extraction, risques ou chat — voyez le coût avant de valider</p>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:center;padding-top:22px">
+      <svg width="24" height="12" viewBox="0 0 24 12" fill="none"><path d="M0 6h20M16 2l6 4-6 4" stroke="var(--color-border-secondary)" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </div>
+    <div style="text-align:center;padding:16px">
+      <div style="width:44px;height:44px;background:#F39C12;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;color:#fff;font-size:16px;font-weight:500">3</div>
+      <h3 style="font-size:14px;font-weight:500;margin-bottom:6px">Obtenez</h3>
+      <p style="font-size:12px;color:var(--color-text-secondary);line-height:1.5">Rapport structuré, chat interactif, export PDF ou DOCX annoté</p>
+    </div>
+  </div>
+</div>
+
+<div style="padding:56px 32px">
+  <div style="text-align:center;margin-bottom:40px">
+    <div class="section-tag">Tarification</div>
+    <h2 style="font-size:26px;font-weight:500;margin-bottom:10px">Payez ce que vous consommez</h2>
+    <p style="color:var(--color-text-secondary);font-size:15px">Aucun abonnement. Les crédits n'expirent jamais.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-bottom:28px">
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;text-align:center">
+      <div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">Starter</div>
+      <div style="font-size:28px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px">$4.90</div>
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:16px">500 crédits</div>
+      <div style="font-size:12px;color:var(--color-text-secondary);padding:8px;background:var(--color-background-secondary);border-radius:6px">~10 analyses complètes</div>
+    </div>
+    <div style="background:var(--color-background-primary);border:2px solid #1B4F72;border-radius:12px;padding:20px;text-align:center;position:relative">
+      <div style="position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#1B4F72;color:#fff;font-size:11px;font-weight:500;padding:3px 12px;border-radius:20px;white-space:nowrap">Le plus populaire</div>
+      <div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">Business</div>
+      <div style="font-size:28px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px">$17.00</div>
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:16px">2 000 crédits · <span style="color:#1E8449;font-weight:500">−15%</span></div>
+      <div style="font-size:12px;color:var(--color-text-secondary);padding:8px;background:var(--color-background-secondary);border-radius:6px">~45 analyses complètes</div>
+    </div>
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px;text-align:center">
+      <div style="font-size:13px;color:var(--color-text-secondary);margin-bottom:8px;font-weight:500">Pro</div>
+      <div style="font-size:28px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px">$70.00</div>
+      <div style="font-size:12px;color:var(--color-text-secondary);margin-bottom:16px">10 000 crédits · <span style="color:#1E8449;font-weight:500">−30%</span></div>
+      <div style="font-size:12px;color:var(--color-text-secondary);padding:8px;background:var(--color-background-secondary);border-radius:6px">~230 analyses complètes</div>
+    </div>
+  </div>
+  <div style="background:var(--color-background-secondary);border-radius:10px;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px">
+    <div>
+      <span style="font-size:14px;font-weight:500">Paiement Mobile Money accepté</span>
+      <span style="font-size:13px;color:var(--color-text-secondary);margin-left:8px">Wave · MTN · Orange Money · Stripe</span>
+    </div>
+    <button class="btn-primary" style="font-size:13px;padding:9px 20px">Commencer avec 100 crédits gratuits</button>
+  </div>
+</div>
+
+<div style="background:var(--color-background-secondary);padding:40px 32px;border-top:0.5px solid var(--color-border-tertiary)">
+  <div style="text-align:center;margin-bottom:32px">
+    <div class="section-tag">Témoignages</div>
+    <h2 style="font-size:24px;font-weight:500">Ce qu'ils en disent</h2>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px">
+      <div style="display:flex;gap:3px;margin-bottom:10px">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+      </div>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.7;margin-bottom:14px">"J'analyse un contrat de 60 pages en moins de 2 minutes. Ce qui me prenait une demi-journée est résolu avant mon café."</p>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:32px;height:32px;background:#E6F1FB;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:#185FA5">AK</div>
+        <div><div style="font-size:13px;font-weight:500">Ama Koné</div><div style="font-size:11px;color:var(--color-text-secondary)">Avocate, Abidjan</div></div>
+      </div>
+    </div>
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px">
+      <div style="display:flex;gap:3px;margin-bottom:10px">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+      </div>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.7;margin-bottom:14px">"Le système de crédits est parfait pour notre PME. On paie uniquement quand on a besoin, sans abonnement inutile en fin de mois."</p>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:32px;height:32px;background:#EAF3DE;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:#3B6D11">SM</div>
+        <div><div style="font-size:13px;font-weight:500">Séverin Mensah</div><div style="font-size:11px;color:var(--color-text-secondary)">DG, Import-Export, Cotonou</div></div>
+      </div>
+    </div>
+    <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;padding:20px">
+      <div style="display:flex;gap:3px;margin-bottom:10px">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="#F39C12"><polygon points="7,1 8.8,5.5 13.5,5.8 9.9,8.9 11.1,13.5 7,10.8 2.9,13.5 4.1,8.9 0.5,5.8 5.2,5.5"/></svg>
+      </div>
+      <p style="font-size:13px;color:var(--color-text-secondary);line-height:1.7;margin-bottom:14px">"La détection de risques a signalé une clause pénale que nous avions manquée dans un appel d'offres de 800M XOF. Inestimable."</p>
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:32px;height:32px;background:#FAEEDA;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:#854F0B">FD</div>
+        <div><div style="font-size:13px;font-weight:500">Fatou Diallo</div><div style="font-size:11px;color:var(--color-text-secondary)">Responsable marchés, Dakar</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="background:#1B4F72;padding:56px 32px;text-align:center">
+  <h2 style="color:#fff;font-size:28px;font-weight:500;margin-bottom:14px">Prêt à gagner du temps<br>sur vos documents ?</h2>
+  <p style="color:rgba(255,255,255,0.75);font-size:15px;margin-bottom:28px">100 crédits offerts à l'inscription. Aucune carte requise.</p>
+  <button class="btn-primary" style="background:#F39C12;font-size:15px;padding:14px 36px;margin-bottom:16px">Créer mon compte gratuitement</button>
+  <p style="color:rgba(255,255,255,0.5);font-size:13px">Mobile Money · Visa · Mastercard · Stripe</p>
+</div>
+
+<div style="padding:20px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:0.5px solid var(--color-border-tertiary)">
+  <div style="display:flex;align-items:center;gap:8px">
+    <svg width="20" height="20" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="6" fill="#F39C12"/><rect x="7" y="7" width="9" height="3" rx="1.5" fill="white"/><rect x="7" y="12" width="14" height="2" rx="1" fill="white" opacity="0.8"/><rect x="7" y="16" width="11" height="2" rx="1" fill="white" opacity="0.6"/></svg>
+    <span style="font-size:14px;font-weight:500">DocuWise</span>
+  </div>
+  <div style="display:flex;gap:20px;flex-wrap:wrap">
+    <a style="font-size:12px;color:var(--color-text-secondary);text-decoration:none">Confidentialité</a>
+    <a style="font-size:12px;color:var(--color-text-secondary);text-decoration:none">CGU</a>
+    <a style="font-size:12px;color:var(--color-text-secondary);text-decoration:none">API Docs</a>
+    <a style="font-size:12px;color:var(--color-text-secondary);text-decoration:none">Contact</a>
+  </div>
+  <span style="font-size:12px;color:var(--color-text-secondary)">© 2026 DocuWise · Cotonou, Bénin</span>
+</div>
+
+</div>

@@ -1,0 +1,26 @@
+# Compose minimal pour dev local : postgres + redis seulement
+# Utiliser avec : docker compose -f docker-compose.infra.yml up -d
+# Puis lancer FastAPI directement : uvicorn app.main:app --reload
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: docuwise_postgres
+    environment:
+      POSTGRES_USER: docuwise
+      POSTGRES_PASSWORD: docuwise
+      POSTGRES_DB: docuwise
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docuwise"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Redis déjà disponible sur localhost:6379 (natif)
+
+volumes:
+  postgres_data:
